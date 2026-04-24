@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian States Tourist Places</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 0;
+        }
+
+        .states-container {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+
+        .state {
+            margin: 15px;
+            cursor: pointer;
+        }
+
+        .state img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s;
+        }
+
+        .state img:hover {
+            transform: scale(1.1);
+        }
+
+        .state p {
+            margin-top: 10px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Tourist Places in Indian States</h1>
+        <p>Click on a state to explore tourist places</p>
+    </header>
+
+    <div class="states-container">
+        <!-- States List with Links to Separate Pages -->
+        <div class="state">
+            <a href="maharashtra.html">
+                <img src="https://media.istockphoto.com/id/1088623396/vector/administrative-and-political-map-of-indian-state-of-maharashtra-india.jpg?s=612x612&w=0&k=20&c=fO-AEhrpIw5cgVyaFBvfqZMKOT-Q_aR-c3_haMPd55U=" alt="Maharashtra">
+                <p>Maharashtra</p>
+            </a>
+        </div>
+        <div class="state">
+            <a href="rajasthan.html">
+                <img src="https://shivshankartirthyatra.com/blog/wp-content/uploads/2023/08/Rajasthan-Land-of-Maharajas-and-Vibrant-Heritage-1.jpg" alt="Rajasthan">
+                <p>Rajasthan</p>
+            </a>
+        </div>
+        <div class="state">
+            <a href="odisha.html">
+                <img src="https://t4.ftcdn.net/jpg/01/96/60/45/360_F_196604566_VbLj8lwfSJkkeqyXb7ym5KLphGesjIW5.jpg" alt="Kerala">
+                <p>Odisha</p>
+            </a>
+        </div>
+        <!-- Add more states here -->
+    </div>
+
+</body>
+</html>
